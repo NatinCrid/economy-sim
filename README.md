@@ -26,10 +26,9 @@ clans, settlements, trade, and more.
 Left alone, the simulated economy **condenses** — producers hoard, the market empties, and
 landless families starve despite a food-rich world. I traced this against real econophysics
 (Yard-Sale / Boghosian / Bouchaud–Mézard wealth-condensation models) and confirmed it's the
-expected attractor for conserved-exchange economies. See
-[`ECONOMY_STRATEGY.md`](ECONOMY_STRATEGY.md) for the full diagnosis, and
-[`NEURAL_AGENTS_DESIGN.md`](NEURAL_AGENTS_DESIGN.md) for the current direction: replacing
-rule-based agent decisions with **neuroevolution** so behavior is *learned*, not authored.
+expected attractor for conserved-exchange economies. The current direction is replacing
+rule-based agent decisions with **neuroevolution** — so behavior is *learned*, not authored,
+with the intelligence manufactured by selection over outcomes rather than hand-written rules.
 
 ## Running it
 
@@ -55,7 +54,6 @@ src/
   Sim/                  Systems: demographics, businesses, banditry, death, ...
   Persistence/          Save/load (JSON)
 viewer/                 Separate desktop viewer (WinForms) for report data
-*.md                    Design docs (economy strategy, market map, neural agents, ...)
 ```
 
 ## Author

@@ -12,3 +12,8 @@ saves/
 .vs/
 .claude/
 *.user
+
+# Planning / design docs — kept locally, not published (READMEs stay tracked)
+*.md
+!README.md
+bootcamp/
