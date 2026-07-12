@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <!-- Server GC: one heap per CPU core, parallel collections. Trades higher memory
+         use for faster gen0/gen1/gen2 pauses on multicore hosts. Workstation GC was the
+         default; for a long-running batch sim (1000y) with a heap that grows late-game
+         to several GB, server GC's parallel sweep is ~10-30% faster wall-clock. The
+         concurrent flag stays default-on so gen2 work overlaps with the mutator. -->
+    <ServerGarbageCollection>true</ServerGarbageCollection>
+    <ConcurrentGarbageCollection>true</ConcurrentGarbageCollection>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Raylib-cs" Version="8.0.0" />
+  </ItemGroup>
+
+  <!-- viewer/ is a separate project (EconomyViewer.csproj) — don't pull its files
+       into the main game build. -->
+  <ItemGroup>
+    <Compile Remove="viewer/**/*.cs" />
+    <None Remove="viewer/**" />
+  </ItemGroup>
+
+</Project>

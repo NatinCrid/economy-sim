@@ -1,0 +1,14 @@
+# .NET build output (matches bin/ and obj/ at any depth, incl. viewer/bin)
+bin/
+obj/
+
+# Simulation run artifacts (large; regenerated on run)
+*.log
+saves/
+*.sav.json
+*.csv
+
+# Tooling / editor
+.vs/
+.claude/
+*.user
