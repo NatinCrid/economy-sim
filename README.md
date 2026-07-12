@@ -7,6 +7,9 @@ markets behave when nobody is steering them. Written in **C# / .NET 10** (~28,00
 > Status: **in development / research.** Not a finished product — a working simulation and
 > analysis engine that I use to test economic ideas.
 
+**New here?** Read [`docs/OVERVIEW.md`](docs/OVERVIEW.md) for what it is and why it's
+interesting, and [`docs/USAGE.md`](docs/USAGE.md) to build it, run it, and read the output.
+
 ## What it models
 
 Every family is an autonomous agent with an inventory, a business, and decisions to make.

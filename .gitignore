@@ -13,7 +13,14 @@ saves/
 .claude/
 *.user
 
-# Planning / design docs — kept locally, not published (READMEs stay tracked)
-*.md
-!README.md
-bootcamp/
+# Internal planning notes — kept local, not published (other docs are tracked)
+/CLAN_STRUCTURE_DESIGN.md
+/DATA_INVENTORY.md
+/DATA_STRUCTURE.md
+/ECONOMY_STRATEGY.md
+/MARKET_MAP.md
+/MARKET_RESTRUCTURE_PLAN.md
+/NEURAL_AGENTS_DESIGN.md
+/REFACTOR_TODO.md
+/design/
+/bootcamp/
