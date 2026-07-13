@@ -59,6 +59,3 @@ src/
 viewer/                 Separate desktop viewer (WinForms) for report data
 ```
 
-## Author
-
-**Kiarash Asefi** — [natincrid.github.io](https://natincrid.github.io) · kiasefi.g@gmail.com
